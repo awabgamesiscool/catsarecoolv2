@@ -1,95 +1,210 @@
-/* General body styling */
-body {
-    background-color: rgb(59, 59, 59);
-    margin: 0;
-    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 
-                 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Why Are Cats Cool?</title>
+  <link rel="icon" type="image/png" href="catfavicon.png">
 
-/* Header */
-#firsth1 {
-    color: white;
-    text-align: center;
-    margin-top: 30px;
-}
-
-/* Subheader */
-#firsth2 {
-    color: white;
-    text-align: center;
-    margin-top: 10px;
-}
-
-/* First cat image */
-#imagediv1 {
-    text-align: center;
-    margin-top: 20px;
-}
-
-#catimage1 {
-    width: 5%;
-    height: auto;
-    background-color: transparent;
-}
-
-/* Paragraph section */
-#paragraphdiv1 {
-    color: white;
-    text-align: center;
-    margin-top: 20px;
-    line-height: 1.6;
-}
-
-#paragraphdiv1 p {
-    margin-bottom: 10px;
-}
-
-#quoteparagraph {
-    font-family: cursive;
-    color: lightgray;
-}
-
-/* Second cat image */
-#catimage2div {
-    text-align: right;
-    margin-right: 5%;
-    margin-top: 40px;
-}
-
-#catimage2 {
-    width: 25%;
-    height: auto;
-    border-radius: 8px;
-}
-
-/* Scroll down sign */
-#scrolldownsign {
-    color: white;
-    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 
-                 'Lucida Sans', Arial, sans-serif;
-    text-align: center;
-    margin-top: -30px;
-    animation: bounce 2s infinite;
-}
-
-/* Bouncing animation */
-@keyframes bounce {
-    0%, 100% {
-        transform: translateY(0);
+  <style>
+    /* === GENERAL STYLING === */
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', 'Lucida Sans', 'Verdana', sans-serif;
+      background: linear-gradient(135deg, #2e2e2e, #1b1b1b);
+      color: #f0f0f0;
+      overflow-x: hidden;
     }
-    50% {
-        transform: translateY(10px);
+
+    h1, h2, h3 {
+      margin: 0;
     }
-}
 
-/* Under construction section */
-#underconstruction1div {
-    text-align: center;
-    margin-top: 100px;
-}
+    a {
+      color: #f2a900;
+      text-decoration: none;
+    }
 
-#underconstructionimage {
-    width: 20%;
-    height: auto;
-    margin-bottom: 3500px;
-}
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* === HEADER === */
+    #Start {
+      text-align: center;
+      padding: 80px 20px 40px;
+      background: linear-gradient(to right, #444, #111);
+      box-shadow: 0 2px 15px rgba(0,0,0,0.4);
+    }
+
+    #firsth1 {
+      font-size: 4rem;
+      letter-spacing: 5px;
+      color: #ffbb00;
+      text-shadow: 0 0 15px #ffbb00aa;
+      animation: glow 3s ease-in-out infinite alternate;
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #ffbb00aa; }
+      to { text-shadow: 0 0 25px #ffdd55; }
+    }
+
+    /* === INTRO === */
+    #firsth2 {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 2.2rem;
+      color: #ffffff;
+    }
+
+    #imagediv1 {
+      display: flex;
+      justify-content: center;
+      margin-top: 25px;
+    }
+
+    #catimage1 {
+      width: 120px;
+      height: auto;
+      border-radius: 50%;
+      box-shadow: 0 0 20px rgba(255, 187, 0, 0.4);
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    #catimage1:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 30px rgba(255, 187, 0, 0.7);
+    }
+
+    /* === PARAGRAPHS === */
+    #paragraphdiv1 {
+      text-align: center;
+      margin: 60px auto;
+      max-width: 700px;
+      line-height: 1.8;
+      font-size: 1.1rem;
+    }
+
+    #paragraphdiv1 p {
+      margin-bottom: 15px;
+    }
+
+    #quoteparagraph {
+      margin-top: 30px;
+      font-style: italic;
+      color: #b3b3b3;
+      font-family: 'Brush Script MT', cursive;
+      font-size: 1.3rem;
+    }
+
+    /* === SECOND CAT IMAGE === */
+    #catimage2div {
+      text-align: right;
+      margin-right: 10%;
+      margin-top: 60px;
+    }
+
+    #catimage2 {
+      width: 25%;
+      min-width: 180px;
+      border-radius: 16px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+      transition: transform 0.5s ease;
+    }
+
+    #catimage2:hover {
+      transform: scale(1.05) rotate(2deg);
+    }
+
+    /* === SCROLL SIGN === */
+    #scrolldownsign {
+      text-align: center;
+      color: #ffbb00;
+      font-size: 1.2rem;
+      margin-top: 60px;
+      animation: bounce 2s infinite;
+    }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(8px); }
+    }
+
+    /* === UNDER CONSTRUCTION === */
+    #underconstruction1div {
+      text-align: center;
+      margin-top: 120px;
+      margin-bottom: 200px;
+    }
+
+    #underconstructionimage {
+      width: 150px;
+      height: auto;
+      opacity: 0.8;
+      transition: opacity 0.3s ease;
+    }
+
+    #underconstructionimage:hover {
+      opacity: 1;
+    }
+
+    /* === FOOTER === */
+    footer {
+      text-align: center;
+      padding: 30px 0;
+      background-color: #111;
+      color: #888;
+      font-size: 0.9rem;
+      letter-spacing: 1px;
+    }
+
+    footer span {
+      color: #ffbb00;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Header -->
+  <div id="Start">
+    <h1 id="firsth1">CATS</h1>
+  </div>
+
+  <!-- Introduction -->
+  <div>
+    <h2 id="firsth2">Why Are Cats Cool?</h2>
+    <div id="imagediv1">
+      <img src="catpic1.png" alt="cat image" id="catimage1">
+    </div>
+  </div>
+  
+  <!-- Paragraphs -->
+  <div id="paragraphdiv1">
+    <p>🐱 Cats don’t get cavities — their saliva protects their teeth naturally!</p>
+    <p>🐾 They are one of the few mammals who can’t taste sweetness — truly mysterious creatures.</p>
+    <p>🌙 Cats are nearsighted but see incredibly well in the dark.</p>
+    <p id="quoteparagraph"><q>я тебя трахну</q> – Orange cat</p>
+  </div>
+
+  <!-- Cat image on the right -->
+  <div id="catimage2div">
+    <img src="catpic2.png" alt="cat picture 2" id="catimage2">
+  </div>
+
+  <!-- Scroll down sign -->
+  <h3 id="scrolldownsign">Scroll down ⬇</h3>
+
+  <!-- Under construction section -->
+  <div id="underconstruction1div">
+    <img src="underconstructioninage.png" alt="under construction image" id="underconstructionimage">
+    <p>More cool cat facts coming soon...</p>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    Made with 🧡 by <span>You</span>
+  </footer>
+</body>
+</html>
